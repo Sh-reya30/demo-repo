@@ -7,17 +7,17 @@ phases:
       - sudo apt-get update
       - sudo apt-get install nginx -y 
 
-    build:
-      commands:
-        - echo build started on 'date'
-        - cp index.html /var/www/html/
+  build:
+    commands:
+      - echo build started on 'date'
+      - cp index.html /var/www/html/
 
-    post_builds:
-      commands:
-        - echo Configuring NGINX
+  post_build:
+    commands:
+      - echo Configuring NGINX
 
-
-  artifacts:
-    files:
-      - /var/www/html/index.html 
+artifacts:
+  files:
+    - /var/www/html/index.html
+ 
 
